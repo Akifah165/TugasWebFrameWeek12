@@ -1,8 +1,6 @@
-<img width="1366" height="768" alt="Image" src="https://github.com/user-attachments/assets/47c118bc-a187-4957-87bb-4fd109218ffc" />
-<img width="1366" height="768" alt="Image" src="https://github.com/user-attachments/assets/a6d37d4f-112e-4d7b-9a83-b990e46a7bac" />
-<img width="1366" height="768" alt="Image" src="https://github.com/user-attachments/assets/1809e560-7633-45d1-9196-c8c8c8cab213" />
-<img width="1366" height="768" alt="Image" src="https://github.com/user-attachments/assets/5ffedbdf-bfcd-41bb-a0a4-0c26e7b12e66" />
-
+<img width="1366" height="768" alt="Image" src="https://github.com/user-attachments/assets/a54175d1-7d2a-4e25-83b4-2d827e6eeb7a" />
+<img width="1366" height="768" alt="Image" src="https://github.com/user-attachments/assets/66f1e562-c2e7-4416-bcde-0999def629b4" />
+<img width="1366" height="768" alt="Image" src="https://github.com/user-attachments/assets/cdd7c997-b494-4c26-97a2-1ffbc2bfeb5c" />
 ## About Laravel
 
 Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
