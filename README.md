@@ -1,11 +1,7 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
-
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+<img width="1366" height="768" alt="Image" src="https://github.com/user-attachments/assets/47c118bc-a187-4957-87bb-4fd109218ffc" />
+<img width="1366" height="768" alt="Image" src="https://github.com/user-attachments/assets/a6d37d4f-112e-4d7b-9a83-b990e46a7bac" />
+<img width="1366" height="768" alt="Image" src="https://github.com/user-attachments/assets/1809e560-7633-45d1-9196-c8c8c8cab213" />
+<img width="1366" height="768" alt="Image" src="https://github.com/user-attachments/assets/5ffedbdf-bfcd-41bb-a0a4-0c26e7b12e66" />
 
 ## About Laravel
 
